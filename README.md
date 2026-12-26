@@ -10,6 +10,10 @@ LENSPECT is an offline Android photography watermark tool for EXIF analysis, len
 
 EXIF 解析与镜头识别 · 32 款摄影模板 · 自由布局与个性化签名 · 批量处理和导出
 
+## 界面预览 / Screenshots
+
+<img src="editor.png" alt="相框样式" width="260"> <img src="analysis.png" alt="影像分析" width="260">
+
 ## 下载与安装 / Download & install
 
 请从 [Releases](../../releases) 下载公测版 1.0.0 APK，在 Android 设备上打开并按系统提示安装。此版本可能存在兼容性或稳定性问题；请保留原始照片备份。公测版 1.0.0 使用原 3.6.0-beta.1 APK，仅发布和下载文件名称更改，APK 未重新打包。
