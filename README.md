@@ -16,9 +16,9 @@ EXIF 解析与镜头识别 · 32 款摄影模板 · 自由布局与个性化签�
 
 ## 下载与安装 / Download & install
 
-请从 [Releases](../../releases) 下载公测版 1.0.0 APK，在 Android 设备上打开并按系统提示安装。此版本可能存在兼容性或稳定性问题；请保留原始照片备份。公测版 1.0.0 使用原 3.6.0-beta.1 APK，仅发布和下载文件名称更改，APK 未重新打包。
+请从 [Releases](../../releases) 下载公测版 1.0.0 APK，在 Android 设备上打开并按系统提示安装。此版本可能存在兼容性或稳定性问题；请保留原始照片备份。APK 内部版本为 1.0.0-beta（versionCode 51）；覆盖升级及数据保留尚未真机验证。
 
-Download Public Beta 1.0.0 from [Releases](../../releases), open the APK on Android and follow the system prompts. This test release may have compatibility or stability issues; keep backups of original photos. It uses the original 3.6.0-beta.1 APK, renamed for this release without repackaging.
+Download Public Beta 1.0.0 from [Releases](../../releases), open the APK on Android and follow the system prompts. This test release may have compatibility or stability issues; keep backups of original photos. The APK's internal version is 1.0.0-beta (versionCode 51). In-place upgrades and data retention have not yet been tested on a device.
 
 旧版能否覆盖更新取决于包名和签名是否一致。卸载可能删除应用数据，请先备份。 / An in-place update requires matching package name and signing certificate. Back up app data before uninstalling.
 
